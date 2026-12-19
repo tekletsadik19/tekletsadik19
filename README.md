@@ -1,151 +1,36 @@
-<div align="center">
+# Hi, I'm Tekletsadik 👋
 
-# Tekletsadik A. Tesfa
+I'm a Flutter & React Native developer based in Salzburg, Austria 🇦🇹, working at the intersection of **fintech** and **voice AI**. I like shipping real products to real users — and sweating the details that make them feel fast, trustworthy and human.
 
-### Software Engineer
+I hold an MSc in Computational Science, and I build across mobile, backend and AI integrations.
 
-**Backend systems · Native iOS · Multiplatform products**
+## What I've shipped
 
-I turn product ideas into reliable, production-ready software.
+- **6 apps** across mobile platforms, from idea to release
+- **CBE Connect** — a cross-border wallet, live on the App Store, for sending money across borders
+- **Pressay** — a voice AI product I'm building now, developed through Cartesia's voice AI programme
 
-<br/>
+## Stack
 
-<a href="https://www.linkedin.com/in/tekletsadik19/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" />
-</a>
-&nbsp;
-<a href="mailto:tekletsadikethiopia21@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" />
-</a>
-&nbsp;
-<img src="https://img.shields.io/badge/Open_to-Engineering_Opportunities-111111?style=flat" />
+- **Mobile:** Flutter / Dart, React Native, Swift, Kotlin
+- **Backend:** TypeScript, Go, Python, PostgreSQL, Supabase, Redis
+- **AI & realtime:** voice AI (Cartesia), WebRTC / Agora, streaming APIs
+- **Payments:** Stripe
+- **Tooling:** Docker, GitHub Actions
 
-</div>
+## Current focus
 
----
+Building Pressay and exploring how voice interfaces can make everyday tasks — especially in finance — simpler and more accessible. On the side I publish small, practical open-source experiments in Flutter, payments and realtime media (see my pinned repositories below).
 
-### What I do
+## Open to work
 
-<table>
-<tr>
-<td width="33%" valign="top">
+I'm open to **full-time, internship and freelance** opportunities in Austria and remote across the EU — especially mobile, fintech and voice AI roles.
 
-#### ⚙️ Backend
+## Find me
 
-Go services, APIs, architecture, PostgreSQL and production systems.
-
-</td>
-<td width="33%" valign="top">
-
-####  Mobile
-
-Swift, SwiftUI and Kotlin Multiplatform applications.
-
-</td>
-<td width="33%" valign="top">
-
-#### ◈ Product
-
-From requirements and architecture to implementation and shipping.
-
-</td>
-</tr>
-</table>
-
-### Core Languages
-
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg" height="46" title="Go"/>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swift/swift-original.svg" height="46" title="Swift"/>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" height="46" title="Kotlin"/>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="46" title="Python"/>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" height="46" title="TypeScript"/>
-</p>
-
-<div align="center">
-
-`Go` · `Swift` · `Kotlin` · `Python` · `TypeScript`
-
-</div>
-
-### Core Stack
-
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" height="42" title="Flutter"/>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="42" title="PostgreSQL"/>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" height="42" title="Redis"/>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="42" title="Docker"/>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" height="42" title="GitHub Actions"/>
-</p>
-
-<div align="center">
-
-`SwiftUI` · `Kotlin Multiplatform` · `Flutter` · `PostgreSQL` · `Redis` · `Docker`
-
-</div>
+- X: [@TekletsadikDev](https://x.com/TekletsadikDev)
+- LinkedIn: [tekletsadik19](https://www.linkedin.com/in/tekletsadik19/)
 
 ---
 
-### Engineering Focus
-
-**4+ years building software** with a focus on:
-
-`Backend Engineering`   `iOS`   `Multiplatform`   `Fintech`   `B2B`
-
-I value **simple architecture, clean APIs, maintainable code and strong product thinking.**
-
----
-
-### Git & GitHub
-
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="40" title="Git"/>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" height="40" title="GitHub"/>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" height="40" title="GitHub Actions"/>
-</p>
-
-<div align="center">
-
-`Git` · `GitHub` · `GitHub Actions` · `CI/CD` · `Pull Requests` · `Code Review`
-
-<br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=Tekletsadik21&show_icons=true&hide_border=true&hide_title=true&theme=transparent&rank_icon=github" height="150" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tekletsadik21&layout=compact&hide_border=true&theme=transparent&langs_count=5" height="150" />
-
-</div>
-
----
-
-### Selected Work
-
-My pinned repositories show how I approach **architecture, implementation, code quality and product development**.
-
-**↓ Explore my pinned projects below**
-
----
-
-<div align="center">
-
-### Have an interesting engineering problem?
-
-<a href="mailto:tekletsadikethiopia21@gmail.com">
-  <img src="https://img.shields.io/badge/Let's_talk-111111?style=for-the-badge&logo=minutemailer&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<sub>Build useful things. Engineer them well. Ship them.</sub>
-
-</div>
+*Thanks for stopping by — if you're building something in mobile, fintech or voice AI, I'd love to hear about it.*
