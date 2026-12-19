@@ -30,6 +30,7 @@ I'm open to **full-time, internship and freelance** opportunities in Austria and
 
 - X: [@TekletsadikDev](https://x.com/TekletsadikDev)
 - LinkedIn: [tekletsadik19](https://www.linkedin.com/in/tekletsadik19/)
+- **Website:** https://tekletsadik.de
 
 ---
 
